@@ -1,5 +1,3 @@
-# Installation
-
 Before proceeding, install the following tools to begin : 
 
 * **Node** : Install [Nodejs](https://nodejs.org/en/) runtime. The best way to install it is to use [NVM](https://github.com/creationix/nvm) or Node Version Manager, using which you can later change or upgrade your node & npm runtime. Follow the [instructions](https://github.com/creationix/nvm#installation) in their page to install. 
