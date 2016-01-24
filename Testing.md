@@ -13,6 +13,7 @@ Now we want to test our API and see whether it is returning an Array of books. C
 
 var request = require('supertest')
 var app = require('../app')
+var expect = require('chai').expect
 
 describe('Apna Library Testing suite', function () {
   
@@ -33,6 +34,7 @@ describe('Apna Library Testing suite', function () {
       .expect('Content-Type', /json/)
       .expect(200)
       .end(function (err, res) {
+        if(err) console.log(err)
         var books = res.body
         expect(books).to.be.an('array')
         done()
