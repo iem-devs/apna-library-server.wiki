@@ -95,7 +95,7 @@ c. Now that the controller is done, all we need is to add the route. Open `route
 
 ```javascript
 var BooksController = require('../controller/books_controller')
-router.get('/books', BooksController.getAllUsers)
+router.get('/books', BooksController.getAllBooks)
 ```
 
 d. Now you are all set. Open a terminal and start a mongo client, and add few records into the `apnalibrary` database
