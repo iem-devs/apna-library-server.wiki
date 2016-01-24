@@ -1,5 +1,3 @@
-# Main
- 
 This wiki will serve as a guide and entry point to the app. Also project roadmap and installation guides would be provided here.
 
 ## Contents
