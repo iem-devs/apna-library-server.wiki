@@ -2,13 +2,13 @@ This wiki will serve as a guide and entry point to the app. Also project roadmap
 
 ## Contents
 
-* Installation
-* Project Structure
-* Dependencies
-* Introduction to MongoDB
-* Writing your first REST API
-* Testing
-* Development Workflow
+* [Installation](Installation)
+* [Project Structure](Project-Structure)
+* [Dependencies](Dependencies)
+* [Introduction to MongoDB](Introduction-to-MongoDB)
+* [Writing your first REST API](Writing-your-first-REST-API)
+* [Testing](Testing)
+* [Development Workflow](Development-Workflow)
 
 ## Prerequisites
 
