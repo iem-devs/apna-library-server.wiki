@@ -45,3 +45,16 @@ describe('Apna Library Testing suite', function () {
 ```
 
 After you are node, type `npm test` to test out. If everything is ok, it should pass with all green! 
+
+```shell
+Express server listening on port 3000
+  Apna Library Testing suite
+    ✓ should return books api (42ms)
+    ✓ should return an array of books
+
+  Apna Library Dummy test stub
+    ✓ should expose api endpoint
+
+
+  3 passing (86ms)
+```
