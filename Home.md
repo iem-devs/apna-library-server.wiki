@@ -12,7 +12,7 @@ This wiki will serve as a guide and entry point to the app. Also project roadmap
 
 ## Prerequisites
 
-Become conversant in git, and understand the procedures of pull, clone, push, fork, PR. Some helpful tutorials : 
+Be conversant in git, and understand the procedures of pull, clone, push, fork, PR. Some helpful tutorials : 
 
 * [Try git in your browser](https://try.github.io/levels/1/challenges/1)
 * [Git explained simply](http://rogerdudler.github.io/git-guide/)
